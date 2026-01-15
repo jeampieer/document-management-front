@@ -1,0 +1,36 @@
+{
+  "name": "mstandardighfrontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.3.6",
+    "@react-pdf/renderer": "^3.4.4",
+    "antd": "^5.16.4",
+    "axios": "^1.6.8",
+    "dayjs": "^1.11.10",
+    "jose": "^5.2.4",
+    "js-cookie": "^3.0.5",
+    "moment": "^2.30.1",
+    "next": "13.5.3",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.2.0",
+    "react-confetti": "^6.1.0",
+    "react-dom": "^18.3.1",
+    "react-icons": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/js-cookie": "^3.0.6",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18.3.0",
+    "eslint": "^8",
+    "eslint-config-next": "14.0.3",
+    "typescript": "^5"
+  }
+}

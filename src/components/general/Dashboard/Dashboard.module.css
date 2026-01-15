@@ -1,0 +1,37 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Dos columnas en pantallas grandes */
+    background: #fff;
+    padding: 2rem;
+    gap: 3rem;
+    width: 100%;
+}
+
+.dona {
+    height: 20rem; /* Altura fija para gráficos de dona */
+}
+
+.bar {
+    height: 30rem; /* Altura fija para el gráfico de barras */
+}
+
+@media only screen and (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr; /* Una sola columna en pantallas pequeñas */
+    }
+    .dona {
+        height: auto; /* Ajusta la altura automáticamente en pantallas pequeñas */
+    }
+    .bar {
+        height: auto; /* Ajusta la altura automáticamente en pantallas pequeñas */
+    }
+}
+
+.chart-title {
+    font-size: 1.2rem; /* Tamaño del texto del título */
+    font-weight: bold; /* Peso del texto del título */
+    color: #333; /* Color del texto del título */
+    text-align: center; /* Centra el texto del título */
+    margin-bottom: 1rem; /* Margen inferior */
+}
+

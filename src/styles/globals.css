@@ -1,0 +1,62 @@
+:root {
+	--main-color: #2E6395;
+	--blue-color: #1c85e8;
+	--secondary-color: #DAD62C;
+	--green-color: #3eaf62;
+	--green-m-color: #009d4d;
+	--white-color: #fff;
+	--yellow-color: #fae900;
+	--yellow2-color: #b36c02;
+	--black-color: #000;
+	--gray-color: #7f92a4;
+	--darkGray-color: #4e4e4e;
+	--red-color: #ff4d4f;
+	--orange-color: #c73728;
+	--whiteblue-color: #dceaf8;
+	--whitered-color: #ffe0e0;
+
+	--text: 1.1428rem;
+
+	--subtitle: 1.125rem;
+	--title: 1.5rem;
+	--title-size-lg: 2rem;
+	--supertitle: 2.375rem;
+}
+
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
+		Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+}
+body {
+	font-size: var(--text) !important;
+}
+
+p {
+	padding: 0 !important;
+}
+
+
+/*  Grid  */
+.autoGrid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+	gap: 0 0.5rem;
+}
+
+.map-container {
+	width: 100%;
+	height: calc(100vh - 20rem);
+}
+
+.ant-tooltip-content {
+	z-index: 100!important;
+}

@@ -1,0 +1,5 @@
+.headersapo .ant-table-thead > tr > th {
+    background-color: #00B7DF !important;
+    color: white; /* Asegúrate de que el texto sea visible */
+}
+  

@@ -1,0 +1,80 @@
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+  
+.treeContainer {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+  
+.mainDocument {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    color: #8B0000;
+    margin-right: 2rem;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.mainDocument:hover {
+    transform: scale(1.1);
+}
+  
+.branches {
+    display: flex;
+    flex-direction: column;
+}
+  
+.branch {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.branch:hover {
+    transform: scale(1.1);
+}
+  
+.branchLine {
+    width: 2rem;
+    height: 2px;
+    background-color: #8B0000;
+    position: relative;
+    margin-right: 1rem;
+}
+  
+.branchContent {
+    display: flex;
+    align-items: center;
+    color: #8B0000;
+}
+
+.icon {
+    margin-right: 0.5rem;
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.documentLink {
+    color: #8B0000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.documentLink:hover {
+    text-decoration: underline;
+}
+
+.reviewerInfo {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+}

@@ -1,0 +1,20 @@
+.container {
+    flex-grow: 3;
+    
+} 
+
+.body {
+    overflow: auto;
+    width: 100%;
+}
+.emailManager {
+    overflow: auto;
+    width: 100%;
+}
+
+@media only screen and (max-width: 1380px) {
+    .container {
+        flex-grow: none;
+        width: 100%;
+    }
+}

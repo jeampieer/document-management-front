@@ -1,0 +1,8 @@
+.container {
+    max-width: 16rem;
+}
+
+.buttonsContainer {
+    display: flex;
+    flex-direction: column;
+}

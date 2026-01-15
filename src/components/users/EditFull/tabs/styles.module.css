@@ -1,0 +1,17 @@
+.tabContainer {
+    background-color: var(--white-color);
+    border-radius: 1rem;
+    padding: 1.5rem;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: 0 0.5rem;
+}
+.header h4{
+    font-size: var(--title);
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+}

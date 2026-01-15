@@ -1,0 +1,44 @@
+.headerContainer {
+    background-color: var(--main-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.headerLeft {
+    display: flex;
+    align-items: center;
+}
+.headerRight {
+    display: flex;
+    align-items: center;
+}
+.containerUserSettings {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.username {
+    color: var(--white-color);
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    line-height: 1;
+}
+.spaceUserSettings {
+    cursor: pointer;
+}
+
+.roleOrTeam {
+    color: var(--light-gray-color);
+    font-weight: 200;
+    font-size: 0.875rem; 
+    line-height: 1;
+    text-align: center;
+}
+
+@media only screen and (max-width: 768px) {
+    .headerContainer {
+        padding: 0 1rem!important;
+    }
+}

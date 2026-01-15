@@ -1,0 +1,48 @@
+.container {
+    display: flex;
+}
+.infoContainer {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: 0 0.5rem;
+}
+.headerLeft {
+    margin-right: 1rem;
+}
+.headerRight {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.nameContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.name {
+    color: var(--main-color);
+    font-weight: 600;
+    font-size: var(--title);
+}
+.stateContainer {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.active {
+    color: var(--main-color);
+    padding: 0 .25rem;
+    font-weight: 600;
+    border: 1px solid var(--main-color);
+    margin-right: .5rem;
+}
+.inactive {
+    color: var(--gray-color);
+    padding: 0 .25rem;
+    font-weight: 600;
+    border: 1px solid var(--gray-color);
+    margin-right: .5rem;
+}
+
